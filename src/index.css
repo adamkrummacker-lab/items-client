@@ -1,0 +1,9 @@
+/* Minimal global reset */
+body {
+  margin: 0;
+  background: #0a0a1a;
+  font-family: 'Segoe UI', sans-serif;
+}
+#root {
+  width: 100%;
+}
